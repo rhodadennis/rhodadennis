@@ -14,7 +14,7 @@ Quantitative Finance | Stochastic Modeling | Portfolio Optimization and Asset Al
 
 * <b>Dadzie-Dennis, R., </b> Feng, B.M. & Hardy, M. (2026). Modeling transition and physical risks in pension plan investment strategies: A multivariate normal regime switching approach. [<i>European Actuarial Journal</i>](https://doi.org/10.1007/s13385-026-00457-8).
 * <b>Dadzie-Dennis, R., </b> Dzidzornu, Samuel K.-B. (2026). Comparative optimisation of managed portfolios across market regimes. [<i>Journal of Applied Mathematics</i>](https://doi.org/10.1155/jama/8261109).
-* <b>Dadzie-Dennis, R., </b> Wirjanto, TS. (2026). A feasibility study of climate portfolio construction strategies. [<i>Annals of Actuarial Science</i>](https://www.cambridge.org/core/journals/annals-of-actuarial-science/article/feasibility-study-of-climate-portfolio-construction-strategies/8563EAFFFA1462086174CF55DF7A32A1)
+* <b>Dadzie-Dennis, R., </b> Wirjanto, TS. (2026). A feasibility study of climate portfolio construction strategies. [<i>Annals of Actuarial Science</i>](https://www.cambridge.org/core/journals/annals-of-actuarial-science/article/feasibility-study-of-climate-portfolio-construction-strategies/8563EAFFFA1462086174CF55DF7A32A1).
 
 <br>
 
