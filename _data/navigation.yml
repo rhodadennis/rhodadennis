@@ -28,6 +28,9 @@ main:
 
   - title: "Service & Awards"
     url: /miscellaneous/
+
+  - title: "SOA Associate Exams 2027"
+    url: /soa-exams-2027-2/
     
   # - title: "CV"
   #   url: /cv-json/
